@@ -1,11 +1,11 @@
-Terms of use (updated 2026-09-15)
+Terms of use (updated 2026-12-31)
 
 This repository contains no data - only GitHub workflow files, which may be viewed for reference.
 
-Data published at https://aikstockdata.com (/data/public/*) is under aiksd-public-1.1:
+Data published at https://aikstockdata.com (/data/public/*) is under aiksd-public-1.2:
 Non-commercial use with attribution; commercial redistribution is not permitted.
-Full text: https://aikstockdata.com/licenses/aiksd-public-1.1.txt
+Full text: https://aikstockdata.com/licenses/aiksd-public-1.2.txt
 Market prices are also subject to the Financial Services Commission source licence
-(KOGL Type 4: attribution, non-commercial, no derivatives).
+(KOGL Type 1: attribution).
 
 History: data files once mirrored here were removed on 2026-07-19; no licence is granted for them.
