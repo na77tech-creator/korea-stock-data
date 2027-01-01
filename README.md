@@ -1,12 +1,14 @@
 # 한국주식데이터 (aikstockdata.com) — watchdog repository
 
-> **Notice (2026-12-31): source licence label corrected. Our own terms are unchanged.** The site's
-> published data is under `aiksd-public-1.2`: Non-commercial use with attribution; commercial redistribution
-> is not permitted. The upstream FSC market-price data was KOGL Type 4 from 2026-09-09 and returned to
-> KOGL Type 1 (attribution) with the portal notice of 2026-12-17.
+> **Notice (2026-12-31): terms wording updated to match the live site.** The site's
+> published data is under `aiksd-public-1.2` (effective 2026-12-31): Non-commercial use with attribution;
+> commercial redistribution is not permitted. Market prices come from the FSC Public Data Portal, whose
+> source licence is KOGL Type 1 (attribution) per the portal notice of 2026-12-17.
+> Full text: https://aikstockdata.com/licenses/aiksd-public-1.2.txt
 
-**Website**: https://aikstockdata.com — KOSPI·KOSDAQ·KONEX 전 종목의 확정 종가(T+1)·DART
-공시·실적을 매 거래일 저녁 JSON·CSV 로 발행합니다. 가입도 API 키도 없고, 일반적인 사용 범위에서 별도 쿼터가 없습니다.
+**Website**: https://aikstockdata.com — KOSPI·KOSDAQ·KONEX 전 종목의 전일 확정 종가·DART
+공시·실적을 매 거래일 저녁(18:30 전후 KST) JSON·CSV 로 발행합니다. 가입도 API 키도 없고, 일반적인 사용 범위에서 별도 쿼터가 없습니다.
+운영: 주식회사 에스비 (SB Co., Ltd.) · 인용용 DOI: https://doi.org/10.5281/zenodo.22502446
 
 - 데이터 카탈로그: https://aikstockdata.com/data/public/index.json
 - 사람이 읽는 안내: https://aikstockdata.com/downloads · https://aikstockdata.com/datasets
