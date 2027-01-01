@@ -128,7 +128,7 @@ jobs:
               diagnosis,
               '',
               '### Where to look',
-              '1. Cloud PC scheduled tasks (KST 10:00 / 16:00 pipeline) - did they run and deploy?',
+              '1. Publish pipeline (KST 18:10 run, ~18:30 publish) - did it run and deploy?',
               '2. Cloudflare Worker / custom domain (aikstockdata.com) status',
               '3. If (c) DATA GATE BREACH: worker.js auth gate / run_worker_first deploy config',
               '',
